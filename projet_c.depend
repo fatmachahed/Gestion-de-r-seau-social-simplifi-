@@ -1,0 +1,10 @@
+# depslib dependency file v1.0
+1765153503 source:c:\users\fatma chahed\onedrive\bureau\cours particuliers asd\pratique\projet_c\main.c
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	<time.h>
+	"sns.h"
+
+1765153122 c:\users\fatma chahed\onedrive\bureau\cours particuliers asd\pratique\projet_c\sns.h
+
